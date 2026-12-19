@@ -1,0 +1,187 @@
+[
+  {
+    "text": "所以我认为这个时候, 它是安全的说明, 证明是维维解决的。 尤其是在我做的程式的设计, 它是一个问题的, 因为 Quad可以做的。 现在那些人比人更好, 我会说Balderdash 那些词。",
+    "start": 0,
+    "duration": 19.8
+  },
+  {
+    "text": "他说,AI写程式已经比人强,这种说法根本是胡扯。 同样写了几十年程式,对同一件事,两人却讲出完全相反的结论。 这支影片整理2026年五位重量级人物的访谈和演讲,要回答一个问题。",
+    "start": 30,
+    "duration": 17.12
+  },
+  {
+    "text": "写程式交给AI之后,工程师的价值还剩下什么? 这件事又会对工程团队的未来带来什么影响? 第一位是Simon Willison,写了27年城市的独立开发者,也是Django的共同作者 第二位就是Boris,Cloud Code是他一手做出来的 第三位是Andre Karpathy,OpenAI共同创办人,曾在Tesla带领自动驾驶团队 Vibe Coding这个词就是他提出来的",
+    "start": 47.72,
+    "duration": 25.82
+  },
+  {
+    "text": "第四位是Microsoft执行长Satia Nadella,少数从软体工程师起家的大型科技公司执行长 第五位是Kent Beck 极限编程XP和测试驱动开发TDD的提出者 照他们对写程式已经解决的认同程度排一排 Boris最积极 Simon高度认同 Nadella务实转向 Karpathy有条件的认同 Kent Beck明确反对 五个人吵得很凶 但有四件事他们其实都同意",
+    "start": 73.54,
+    "duration": 27.74
+  },
+  {
+    "text": "另外有三件事到现在还没有共识 先看第一个共识 被解决的到底是哪一段 Simon把写程式讲成一个回圈 回圈里的写 测 看结果 再修改 Agent现在都能自己来",
+    "start": 101.28,
+    "duration": 29.88
+  },
+  {
+    "text": "Simon说 以前的模型大概跑20轮 就搞不清楚自己在做什么 现在可以连续跑好几个小时 甚至好几天 所以Simon过去半年的城市 有98%是AI写的 Boris更彻底 从2025年11月起 他没有再亲手改过任何一段城市码 他每天送出10到30个Pull Request 录节目的同时 还有大约5个Agent在跑 就连立场最保守的Kent Beck也承认 他写过至少三本讲城市手艺的书",
+    "start": 131.16,
+    "duration": 29.76
+  },
+  {
+    "text": "现在都过时了 应该丢掉 怎么命名 怎么把逻辑拆小 怎么排版 这些决定已经没有以前那么大的影响力 第二个共识 写程式变便宜以后 瓶颈跑到哪里去了 Nadella在Microsoft看到的变化是这样 他说 程式码从输入变成了输出 以前是工程师一段一段写进去 现在是agent产出来的东西",
+    "start": 160.92,
+    "duration": 28.82
+  },
+  {
+    "text": "所以有两件事变得更重要 第一是规格与意图 也就是你到底要什么 第二是验证,每一次失败都要回头补一个测试案例,确认真的修好了 Kent Beck把AI叫做神灯精灵,他会实现你的愿望,但给你的常常不是你真正想要的",
+    "start": 189.74,
+    "duration": 17.9
+  },
+  {
+    "text": "他举了一个例子,有人花了1万美元的tokeen让AI做出一个C语言编译器深入去看 它只是像一个编译器 以前看到一段城市写得干净整齐 大致可以推论它可靠 Kentbeck说 现在这种推论不成立了 所以他主张 面对AI的产出 要用怀疑甚至对抗的眼光去检查 验证里面最急的是资安",
+    "start": 207.64,
+    "duration": 29.5
+  },
+  {
+    "text": "Simon说 2026年的模型找漏洞 写攻击城市的能力突然变强 漏洞像雪崩一样冒出来 Linux Kernel里一个藏了21年的bug被找了出来 他自己的一个版本就一次修了13个资案漏洞 而且找到漏洞还不够",
+    "start": 237.14,
+    "duration": 28.64
+  },
+  {
+    "text": "修补还要真的装上去 Simon举例 如果全世界有100万台冰箱跑着有漏洞的软体 就得有人去更新100万台冰箱 开源专案也被大量AI产生的漏洞回报淹没 哪一个真的要修还是要懂的人来判断 就连最积极的Boris也说 城市虽然100%是Claude写的 他还是会看确认它正确安全 在Anthropic每一个Pool Request都先由Claude审查 之后还有一层人工审查 第三个共识是理解",
+    "start": 265.78,
+    "duration": 29.1
+  },
+  {
+    "text": "Carpathy被问到 当智慧变得很便宜 还有什么值得深入学习 他引用了一句他最近一直在想的话 为什么理解不能外包 Carpathy的说法是 模型的能力参差不齐 他用jagged这个字来形容 同一个顶尖模型 可以重构十万行的城市 也能找出临日漏洞 可是你问他",
+    "start": 294.88,
+    "duration": 29.96
+  },
+  {
+    "text": "洗车厂在50公尺外 我要去洗车 该开车还是走路 他会建议你走路 因为很近 所以人要留在回圈里 随时知道他在做什么 理解也不是要你背API Carpathy说 Pytorch里 Reshape Permute 这些细节 他现在也记不得 也不需要记 但底层的资料怎么存放 什么时候会多复制一份记忆体 你还是要懂 品位 工程判断和设计 仍然在你手上 理解也包括判断",
+    "start": 324.84,
+    "duration": 28.68
+  },
+  {
+    "text": "该不该写这个程式 Carpathy写过一个叫MenuGen的App 拍下没有图片的餐厅菜单 帮每道菜生成一张照片 他花了不少功夫把它架起来 后来发现 直接把菜单照片丢给Gemini 请他把菜的图画上去 就做到了 他说 这个App根本不该存在 Simon也有一个例子 家里40个没拆的箱子 其中一个传出烟雾侦测器 没电的B声 他用两只手机 两台笔电和一台iPad 当成五只麦克风",
+    "start": 353.52,
+    "duration": 28.1
+  },
+  {
+    "text": "叫Agent做出一套三角定位系统 误差在40公分以内 他说 正因为他知道这件事做得到 才能用一段很短的prompt把它交代出去 Carpathy把用AI写程式分成两种 Vibe Coding是把所有人的地板拉高 谁都能做出会动的东西 Agentic Engineering则是守住专业软体原本的品质门槛 不能因为用了AI就多出漏洞 你还是要为你的软体负责 他说做得好的人速度能快上远远不止十倍",
+    "start": 381.62,
+    "duration": 29.58
+  },
+  {
+    "text": "第四个共识 工程师的工作越来越像主管 Simon有一个星期天 同时推进了六个专案 在不同的agent之间切换 以前大家都说不不要打断正在写程式的工程师, 因为他脑中堆着一整叠脉络,",
+    "start": 411.2,
+    "duration": 28.78
+  },
+  {
+    "text": "一被打断就要重来. 现在那些脉络都在Agent那里, 随时可以问他, 我们刚刚做到哪? 所以Simon说, 他变得随时可以被打断. 他也观察到, 当过Team Lead或工程主管的朋友适应得最好, 一路刻意避开管理职的人, Now, the most surprised.",
+    "start": 440.26,
+    "duration": 16.54
+  },
+  {
+    "text": "Nadella said it's the whole organization's system, the軟件 factory. Windows team is making a new process from the record record to the good process of the process of the construction factory. But Windows is a big company, which is a big system for several years. The construction system is still the original one. So, from the control of the system, the construction, the construction, and the CICD, and the direction of the CICD, it's very important to keep it.",
+    "start": 457.36,
+    "duration": 20.9
+  },
+  {
+    "text": "He also mentioned, how the company of AI was born in the original. Right? Then they add, that person maxes their token budget, and then says let's add the next human, and then that human gets a token budget, and then their factory gets the budget.",
+    "start": 478.66,
+    "duration": 17.14
+  },
+  {
+    "text": "换句话说,公司成长的单位变成一个人加一笔 token预算。这个人把预算用满了,再加下一个人和下一笔预算。他强调,这不是要贬低工程专业,而是让专业用新的杠杆发挥出来。工厂里的agent要怎么管?",
+    "start": 495.8,
+    "duration": 15.78
+  },
+  {
+    "text": "Nadella提醒,模型越来越强,却没有越来越可靠 也就是说,agent可以很聪明,但不能让他直接握有权限 中间要有一层信任架构,看得到他做了什么 Four categories, there are three differences.",
+    "start": 511.58,
+    "duration": 29.9
+  },
+  {
+    "text": "First, the project will become a more advanced scientist, or everyone will become a more advanced builder? Boris stands at Builder. He used the printing test to be used by Builder.",
+    "start": 542.12,
+    "duration": 15.74
+  },
+  {
+    "text": "The 15th century in Japan, the average of the average of the average of 1% will be low to 1% of the average of 1%. After the average of the average of the average of 1% will be low to 1%. he doesn't like writing in writing and writing. He likes to paint a picture and a picture. Boris said, In his team, 工程, product management and design have almost half a difference.",
+    "start": 558.48,
+    "duration": 18.9
+  },
+  {
+    "text": "The most important thing is the understanding of the world can be far away. Simon's view is not the same. He used to be a tool for the tool. There are all tools for the teaching videos on the internet, but most people would like to pay for the tool for the tool. The professional engineering team should do is the past that can't be done in a complicated system.",
+    "start": 577.9,
+    "duration": 16.62
+  },
+  {
+    "text": "I think the one thing to watch out for is if the only thing you enjoy is somebody else giving you a spec and then you sit down and you figure out how to turn that into code that's the thing that's most at risk at the moment 只做规格进,城市出的人最危险 但像资安这种需要深厚工程知识的地方 还是要靠专业 Nadella也说 Microsoft内部成长最快的职位之一 是Forward Deployed Engineer 也就是派到客户身边 直接帮客户把系统做起来的工程师 那新人呢",
+    "start": 594.52,
+    "duration": 29.98
+  },
+  {
+    "text": "Simon originally expected the most hard work. Now he said that it's hard to say that it's hard to say. Because many companies stopped working on new jobs. But he also said that some companies are particularly looking for AI to work on new jobs. These people are not used to use the equipment, and they are more likely to run into the world.",
+    "start": 624.52,
+    "duration": 17.16
+  },
+  {
+    "text": "The second issue is that the machine can be fully automatic, not need people? Kent Beck used a picture to show his concern. The right-hand side is the function of the function of the future. Every single component uses a little future. At the end, the system is wrong and the only thing is wrong.",
+    "start": 642.18,
+    "duration": 16.48
+  },
+  {
+    "text": "Just to open a new project. It used to take us a hundred people ten years to get to this absolute zero state where we can't make any changes without breaking something else. And now, with AI, I can do this in the privacy of my own office.",
+    "start": 658.67,
+    "duration": 17.56
+  },
+  {
+    "text": "One person, one week.",
+    "start": 676.75,
+    "duration": 3.02
+  },
+  {
+    "text": "They only took 15 minutes to make the whole morning of the day, and it was more clear. Kent Beck said, writing is a learning process, the only thing that is simply made to produce. So he did not have a complete production of the entire machine, which is Dark Factory, very悲观.",
+    "start": 701.67,
+    "duration": 17
+  },
+  {
+    "text": "He also didn't look good to write a perfect framework that makes AI once a year's production. He said, that's the development of the ocean. And the development of the ocean has never been successful. On the other hand, Boris is running the way to the digital media. He said, Claude has started reading the users' return, errors' report and the data to check out what to do, what to do.",
+    "start": 726.67,
+    "duration": 18.12
+  },
+  {
+    "text": "The last difference is, this transition makes the engineer more happy or more tired. Boris said, he never enjoyed writing the city, because he doesn't need to fix the details of the broken pieces. Simon's feeling is just the same. And you'd have thought I'd be making my work easier? Like my life should be easier if the tools are doing all of this stuff.",
+    "start": 745.55,
+    "duration": 17.98
+  },
+  {
+    "text": "And I'm finding the exact opposite. I've never felt so challenged intellectually. Like I'm working so much harder now. And just everything is difficult. And I realized it's because all of the easy stuff is done. It's handled for me. He called it AI mania. If the agent doesn't run away, he thinks he's wasting time.",
+    "start": 763.83,
+    "duration": 17.62
+  },
+  {
+    "text": "He doesn't sleep well. He also named a name for the engineer's failure. Deep Blue. He was born in 1997 when he was defeated the Western champion Kasparov. But he thought, if the project really was left, why he now worked so hard and had so many value?",
+    "start": 781.67,
+    "duration": 15.4
+  },
+  {
+    "text": "Kent Beck was another one of the reasons, the value of the money. Input, output, result, and purpose is a chain. AI is a lot of money, that is only the amount of input and purpose is related to the amount. Pull request is the same. The real important thing is whether the behavior of the user is changing, and whether the user is changing and using the user's ability to move forward.",
+    "start": 797.07,
+    "duration": 21.8
+  },
+  {
+    "text": "把五个人的说法放在一起 未来的关注重点有三个 第一,决定要做什么,做到什么程度 这要靠不能外包的理解 第二,证明他是对的 验证,资安,对AI的产出保持怀疑 第三,设计让agent能可靠工作的系统 而且让系统未来还改得动 最后,Simon在节目尾声说了一句话 The one thing I don't think agents have is agency in terms of",
+    "start": 818.87,
+    "duration": 28.74
+  },
+  {
+    "text": "That I still think is a uniquely human trait 写程式交给AI以后 决定要往哪里走 要改变什么 还是要靠人自己的能动性",
+    "start": 847.61,
+    "duration": 8.88
+  }
+]
