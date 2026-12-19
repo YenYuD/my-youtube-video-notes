@@ -1,10 +1,10 @@
-# AI 時代不理解的代價：Kenji 與 Jocelin 何婕對談
+# 一行程式碼都沒看，她怎麼發現 AI 的設計有問題？｜專訪前 Meta Tech Lead Jocelin Ho
 
 - 影片連結：https://youtu.be/r9htUo8z0-Y
 - 影片長度：未取得（這份逐字稿來源沒有時間軸）
 - 逐字稿來源：TubeTranscript，原始輸出存於 `raw/r9htUo8z0-Y.txt`
 - 校正日期：2026-12-20
-- 標題說明：此標題為依內容所下，非影片原始標題
+- 頻道：矽谷輕鬆談 Just Kidding Tech
 
 ## 閱讀前說明
 
