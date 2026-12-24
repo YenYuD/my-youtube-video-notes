@@ -56,3 +56,4 @@ flowchart TD
 | 2026-12-20 | [寫程式交給 AI 之後，工程師還剩什麼？五位重量級人物的共識與分歧](<transcripts/寫程式交給 AI 之後，工程師還剩什麼？五位重量級人物的共識與分歧.md>) | https://youtu.be/soLgqhirjt4 |
 | 2026-12-20 | [一行程式碼都沒看，她怎麼發現 AI 的設計有問題？｜專訪前 Meta Tech Lead Jocelin Ho](<transcripts/一行程式碼都沒看，她怎麼發現 AI 的設計有問題？｜專訪前 Meta Tech Lead Jocelin Ho.md>) | https://youtu.be/r9htUo8z0-Y |
 | 2026-12-20 | [Migrating the Messages API from Python to Rust](<transcripts/Migrating the Messages API from Python to Rust.md>) | https://youtu.be/fTWF6Z_CdyA |
+| 2026-12-24 | [I Lead Claude Duet. Here Are My 10 Favorite Use Cases \| Karan Ahuja](<transcripts/I Lead Claude Duet. Here Are My 10 Favorite Use Cases \| Karan Ahuja.md>) | https://youtu.be/0mBU9pch-SI |
