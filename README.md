@@ -59,6 +59,7 @@ flowchart TD
 | 2026-12-20 | [Migrating the Messages API from Python to Rust](<transcripts/Migrating the Messages API from Python to Rust.md>) | https://youtu.be/fTWF6Z_CdyA |
 | 2026-12-24 | [I Lead Claude Duet. Here Are My 10 Favorite Use Cases \| Karan Ahuja](<transcripts/I Lead Claude Duet. Here Are My 10 Favorite Use Cases \| Karan Ahuja.md>) | https://youtu.be/0mBU9pch-SI |
 | 2026-12-25 | [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic](<transcripts/Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic.md>) | https://youtu.be/vlfCjWuv4es |
+| 2026-12-25 | [From Assistant to Software Factory - 3 levels](<transcripts/From Assistant to Software Factory - 3 levels.md>) | https://youtu.be/nxi9M5jVTs0 |
 
 ## 文章筆記
 
