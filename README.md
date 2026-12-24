@@ -5,6 +5,7 @@ YouTube 影片逐字稿（繁體中文校正版），用來以閱讀取代觀看
 ## 結構
 
 - `transcripts/`：校正後的逐字稿，檔名為影片原始標題
+- `articles/`：非 YouTube 的文章筆記，保留原檔內容
 - `raw/`：轉錄工具的原始輸出，檔名為 `影片ID.json`（含時間軸）或 `影片ID.txt`（純文字）
 
 ## 流程
@@ -57,3 +58,9 @@ flowchart TD
 | 2026-12-20 | [一行程式碼都沒看，她怎麼發現 AI 的設計有問題？｜專訪前 Meta Tech Lead Jocelin Ho](<transcripts/一行程式碼都沒看，她怎麼發現 AI 的設計有問題？｜專訪前 Meta Tech Lead Jocelin Ho.md>) | https://youtu.be/r9htUo8z0-Y |
 | 2026-12-20 | [Migrating the Messages API from Python to Rust](<transcripts/Migrating the Messages API from Python to Rust.md>) | https://youtu.be/fTWF6Z_CdyA |
 | 2026-12-24 | [I Lead Claude Duet. Here Are My 10 Favorite Use Cases \| Karan Ahuja](<transcripts/I Lead Claude Duet. Here Are My 10 Favorite Use Cases \| Karan Ahuja.md>) | https://youtu.be/0mBU9pch-SI |
+
+## 文章筆記
+
+| 日期 | 標題 | 來源 |
+|---|---|---|
+| 2026-12-24 | [Claude Code 中文教學](<articles/Claude Code 中文教學.md>) | https://www.threads.com/@boris_cherny/post/DhTZKwek_om |
