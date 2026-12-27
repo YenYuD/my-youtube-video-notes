@@ -60,6 +60,7 @@ flowchart TD
 | 2026-12-24 | [I Lead Claude Duet. Here Are My 10 Favorite Use Cases \| Karan Ahuja](<transcripts/I Lead Claude Duet. Here Are My 10 Favorite Use Cases \| Karan Ahuja.md>) | https://youtu.be/0mBU9pch-SI |
 | 2026-12-25 | [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic](<transcripts/Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic.md>) | https://youtu.be/vlfCjWuv4es |
 | 2026-12-25 | [From Assistant to Software Factory - 3 levels](<transcripts/From Assistant to Software Factory - 3 levels.md>) | https://youtu.be/nxi9M5jVTs0 |
+| 2026-12-27 | [What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford](<transcripts/What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford.md>) | https://youtu.be/2h8Fy23XQv0 |
 
 ## 文章筆記
 
