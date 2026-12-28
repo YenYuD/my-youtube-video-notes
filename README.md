@@ -63,6 +63,7 @@ flowchart TD
 | 2026-12-27 | [What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford](<transcripts/What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford.md>) | https://youtu.be/2h8Fy23XQv0 |
 | 2026-12-28 | [什麼是 Harness Engineering？AI 程式代理的六個組成（標題依內容所下）](<transcripts/2026-12-28-what-is-harness-engineering-v5Uqw_HnVL4.md>) | https://youtu.be/v5Uqw_HnVL4 |
 | 2026-12-28 | [Stanford CS329Z Introduction — What Are Agentic Systems?（標題取自第三方摘要站）](<transcripts/2026-12-28-stanford-cs329z-intro-agentic-systems-DGI4vucR71w.md>) | https://youtu.be/DGI4vucR71w |
+| 2026-12-28 | [Anthropic, Claude, Claude Code, AI Agents & the Future of Programming \| Lex Fridman Podcast #507](<transcripts/Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507.md>) | https://youtu.be/Ghu6Od2nCuA |
 
 ## 文章筆記
 
