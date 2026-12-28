@@ -61,6 +61,7 @@ flowchart TD
 | 2026-12-25 | [Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic](<transcripts/Rethinking Claude Code Best Practices — Lydia Hallie, Anthropic.md>) | https://youtu.be/vlfCjWuv4es |
 | 2026-12-25 | [From Assistant to Software Factory - 3 levels](<transcripts/From Assistant to Software Factory - 3 levels.md>) | https://youtu.be/nxi9M5jVTs0 |
 | 2026-12-27 | [What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford](<transcripts/What Should You Study as AI Moves Fast? Advice from Afshine & Shervine Amidi at Stanford.md>) | https://youtu.be/2h8Fy23XQv0 |
+| 2026-12-28 | [什麼是 Harness Engineering？AI 程式代理的六個組成（標題依內容所下）](<transcripts/2026-12-28-what-is-harness-engineering-v5Uqw_HnVL4.md>) | https://youtu.be/v5Uqw_HnVL4 |
 
 ## 文章筆記
 
